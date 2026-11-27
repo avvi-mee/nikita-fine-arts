@@ -3,7 +3,6 @@ import type { Artwork, Category, Settings } from "./types";
 const inr = new Intl.NumberFormat("en-IN", { style: "currency", currency: "INR", maximumFractionDigits: 0 });
 export const formatPrice = (amount: number) => inr.format(amount);
 
-
 export const siteUrl = () => "https://www.nikitafinearts.in";
 
 /** CSS variables for the accent colour plus black or white text, whichever reads better on it. */
